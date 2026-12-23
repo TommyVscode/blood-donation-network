@@ -9,8 +9,8 @@ procedure.
 **Course:** CSE384 Database Design Lab, Southeast University (Section 4, Group 3)
 
 **Team**
-- MD. Shahadat Hossen (2024000000252) — requirement analysis, ER diagram, CREATE TABLE
-- **Tarikul Islam Tamim (2024000000257) — sample data design and INSERT statements (482 rows)**
+- MD. Shahadat Hossen (2024000000252) — requirement analysis, CREATE TABLE
+- **Tarikul Islam Tamim (2024000000257) — sample data design, er-diagram and INSERT statements (482 rows)**
 - Jobaer Al Nabil (2024000000265) — testing
 
 ## ER Diagram
